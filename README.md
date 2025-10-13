@@ -22,9 +22,3 @@ Aplikasi web modern untuk mengelola katalog buku dengan React.js dan Express.js
 cd frontend
 npm install
 npm start
-
-### Backend
-```bash
-cd backend
-npm install
-npm start
